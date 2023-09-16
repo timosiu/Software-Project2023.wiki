@@ -6,7 +6,7 @@
 # WoW (Ways of Working)
 # DoD (Definition of Done)
 # Links to other pages:
-- [[Link Requirements|Requirements]]
+- [[Requirements|Requirements]]
 - Scrum
 - Design
 - Testing
