@@ -7,8 +7,8 @@
 # DoD (Definition of Done)
 # Links to other pages:
 - [[Requirements|Requirements]]
-- Scrum
-- Design
-- Testing
-- Installation and Maintenance
+- [[Scrum|Scrum]]
+- [[Design|Design]]
+- [[Testing|Testing]]
+- [[Installation and Maintenance|Installation and Maintenance]]
 
