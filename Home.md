@@ -1,1 +1,14 @@
-Welcome to the Software-Project2023 wiki!
+# Project information
+- Project name
+- Project description
+- Team members
+- Practices
+# WoW (Ways of Working)
+# DoD (Definition of Done)
+# Links to other pages:
+- Requirements
+- Scrum
+- Design
+- Testing
+- Installation and Maintenance
+
