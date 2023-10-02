@@ -1,10 +1,13 @@
 # Project information
-- Project name
-- Project description
-- Team members
+- Project name: Hippie Hotel
+- Project description: A webapp for a hotel service of some kind.
+- Team members: William Reima, Sami Saastamoinen, Aleksi Virtanen, Timo Siuruainen
 - Practices
 # WoW (Ways of Working)
+- Team has scrum meetings twice a week
+- Review of code required before pushing to main branch
 # DoD (Definition of Done)
+- 
 # Links to other pages:
 - [[Requirements|Requirements]]
 - [[Scrum|Scrum]]
