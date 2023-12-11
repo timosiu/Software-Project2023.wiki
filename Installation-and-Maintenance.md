@@ -2,7 +2,7 @@
 
 ### Live version
 
-The live version of this software is deployed on Render: [Link](https://foresthavenresort.onrender.com/)
+The live version of this software is deployed on [Render](https://foresthavenresort.onrender.com/)
 
 ### Local version
 
