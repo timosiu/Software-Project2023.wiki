@@ -3,7 +3,7 @@
 
 ## Technical Requirements
 
-The project stack consits of the following:
+The project stack consists of the following:
 
 ### Frontend
 
