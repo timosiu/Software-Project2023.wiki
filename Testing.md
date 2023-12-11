@@ -1,3 +1,3 @@
 # Testing
 
-Testing was done using Jest. Tests were run on functionalities concurrent to their design.
+Testing was done using Jest and manually. Automated tests were done on backend functions, while frontend was tested manually.
