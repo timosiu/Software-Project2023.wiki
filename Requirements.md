@@ -1,15 +1,25 @@
 # Requirements
 ## General information
 
-## technical requirements
+## Technical Requirements
+
+The project stack consits of the following:
 
 ### Frontend
 
 - Vite + React
+- Tailwind CSS
 
 ### Backend
 
-- Node + Express + Jest
+- Node.js
+- Express.js
+- Jest
+- MySql
 
-## Functional requirements
- 
+## Functional Requirements
+User should have the:
+- Ability to create an account
+- Ability to view available rooms, activities and services
+- Ability to book rooms
+- Ability to view their reservations
