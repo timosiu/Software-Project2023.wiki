@@ -1,9 +1,5 @@
 # Installation and Maintenance
 
-### Live version
-
-The live version of this software is deployed on [Render](https://foresthavenresort.onrender.com/)
-
 ### Local version
 
 To run a local version of this project, follow these instructions:
